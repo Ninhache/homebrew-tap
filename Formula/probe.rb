@@ -1,8 +1,8 @@
 class Probe < Formula
   desc "Health checks for local dev services, from the CLI or a Makefile"
   homepage "https://github.com/Ninhache/probe"
-  url "https://registry.npmjs.org/@ninhache/probe/-/probe-1.10.0.tgz"
-  sha256 "0a9f4c6682d531d3c4f52f373b54b181348cea8f12259c97beb9a32f9e2bb184"
+  url "https://registry.npmjs.org/@ninhache/probe/-/probe-1.11.0.tgz"
+  sha256 "6973ab28526f2a8ed1e70d027f1943e3f2a92f7dcd711de66e7c6502b793948b"
   license "MIT"
 
   depends_on "node"
